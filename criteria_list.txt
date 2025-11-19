@@ -1,0 +1,58 @@
+{
+  "criteria": [
+    {
+      "name": "HIPAA Compliance & BAA Readiness",
+      "importance": "high",
+      "category": "compliance",
+      "description": "The software must be fully compliant with the Health Insurance Portability and Accountability Act (HIPAA) to ensure patient data privacy. The vendor must be willing to sign a Business Associate Agreement (BAA), assuming legal liability for safeguarding Protected Health Information (PHI) during all voice interactions and data processing."
+    },
+    {
+      "name": "Seamless EHR/PMS Integration",
+      "importance": "high",
+      "category": "technical",
+      "description": "The agent must integrate bidirectionally with the clinic's Electronic Health Record (EHR) or Practice Management System (e.g., Epic, Athenahealth, DrChrono). It needs to read real-time availability to prevent double-booking and write appointment details, cancellations, or patient notes directly into the system without manual staff entry."
+    },
+    {
+      "name": "Intelligent After-Hours Triage & Escalation",
+      "importance": "high",
+      "category": "feature",
+      "description": "Crucial for non-working hours, the AI must distinguish between routine requests (scheduling, refills) and medical emergencies. It needs customizable logic to route urgent calls to an on-call doctor's line or instruct the patient to dial emergency services (e.g., 911) immediately, ensuring patient safety when the desk is unstaffed."
+    },
+    {
+      "name": "Medical Speech Recognition Accuracy",
+      "importance": "high",
+      "category": "technical",
+      "description": "The system's Natural Language Understanding (NLU) capabilities must be specifically trained on medical terminology, drug names, and clinical context. It requires a high transcription accuracy rate (95%+) to correctly interpret patient needs and avoid errors in booking reasons or prescription refill requests."
+    },
+    {
+      "name": "Automated Appointment Management",
+      "importance": "high",
+      "category": "feature",
+      "description": "The core functional requirement: the agent must autonomously handle the full lifecycle of appointments. This includes verifying patient identity, finding slots based on specific provider rules, booking the appointment, sending confirmation SMS/emails, and handling rescheduling or cancellations."
+    },
+    {
+      "name": "Total Cost of Ownership & ROI Model",
+      "importance": "medium",
+      "category": "business",
+      "description": "Evaluation of the pricing structure (e.g., per minute, per dedicated agent, or flat fee). The cost should be justified by the reduction in overtime pay for staff, decreased 'no-show' rates through automated reminders, and the ability to capture revenue from appointments booked after hours that would otherwise be lost."
+    },
+    {
+      "name": "Data Encryption & Security Standards",
+      "importance": "high",
+      "category": "compliance",
+      "description": "Beyond basic compliance, the technical infrastructure must ensure data is encrypted both in transit (during the call) and at rest (in logs/databases). Look for SOC 2 Type II certification, which validates the vendor's internal security controls, availability, and processing integrity."
+    },
+    {
+      "name": "Multilingual Support",
+      "importance": "medium",
+      "category": "feature",
+      "description": "The ability to detect and switch languages automatically to serve a diverse patient demographic. This ensures equitable access to care for non-English speakers who may call the clinic, preventing language barriers from becoming barriers to appointment access."
+    },
+    {
+      "name": "Call Analytics & Sentiment Analysis",
+      "importance": "medium",
+      "category": "business",
+      "description": "The platform should provide a dashboard with actionable insights, such as peak call times, common reasons for after-hours calls, and patient sentiment analysis. This data helps the clinic make informed business decisions about staffing and operational hours."
+    }
+  ]
+}
